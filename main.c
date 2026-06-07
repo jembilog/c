@@ -2,6 +2,6 @@
 
 
 int main(){
-	printf("Hello Github\n");
+	printf("Updated version\n");
 	return 0;
 }
